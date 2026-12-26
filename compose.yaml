@@ -1,0 +1,16 @@
+services:
+  smart-shopping:
+    build: .
+    image: smart-shopping:local
+    container_name: smart-shopping
+    ports:
+      - "3000:3000"
+    environment:
+      DB_PATH: /data/shopping.db
+      COOKIE_SECURE: "false"
+    volumes:
+      - smart-shopping-data:/data
+    restart: unless-stopped
+
+volumes:
+  smart-shopping-data:

@@ -1,0 +1,16 @@
+node_modules
+dist
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+data
+coverage
+test-results
+playwright-report
+*.log
+*.db
+*.sqlite
+*.sqlite3
+.musepool

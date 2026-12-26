@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --p-yellow: oklch(97% 0.24 110);
+  --p-yellow-soft: oklch(96% 0.07 105);
+  --p-ink: oklch(18% 0.015 85);
+  --p-paper: oklch(98.5% 0.008 100);
+  --p-surface: oklch(100% 0.004 100);
+  --p-muted: oklch(48% 0.02 85);
+  --p-line: oklch(24% 0.015 85);
+  --p-soft-line: oklch(87% 0.015 95);
+  --p-coral: oklch(63% 0.19 35);
+  --p-green: oklch(45% 0.11 155);
+  --background: var(--p-paper);
+  --foreground: var(--p-ink);
+  --border: var(--p-soft-line);
+  --radius: 0;
+  color: var(--p-ink);
+  background: var(--p-paper);
+  font-family: "Manrope Variable", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100dvh; background: var(--p-paper); color: var(--p-ink); font-size: 15px; line-height: 1.6; }
+button, input, select, textarea { font: inherit; }
+button, select { cursor: pointer; }
+button { color: inherit; }
+button:disabled, input:disabled { cursor: not-allowed; opacity: .55; }
+a { color: inherit; }
+button, a, input, select, summary { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid var(--p-coral); outline-offset: 3px; }
+::selection { background: var(--p-yellow); color: var(--p-ink); }
+h1, h2, h3, p { margin-top: 0; }
+h1, h2, h3 { line-height: 1.12; letter-spacing: -.035em; }
+input, select { min-height: 44px; }
+small { line-height: 1.45; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
